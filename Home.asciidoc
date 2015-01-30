@@ -1,0 +1,5 @@
+== Welcome to the SlideshowFX wiki!
+
+Find some useful resources:
+
+https://github.com/twasyl/SlideshowFX/wiki/SlideshowFX-developer-documentation[SlideshowFX developer documentation]
